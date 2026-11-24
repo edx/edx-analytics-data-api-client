@@ -6,15 +6,15 @@
 #
 astroid==4.3.4
     # via pylint
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements/base.txt
     #   requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   -r requirements/base.txt
     #   requests
-coverage[toml]==7.17.3
+coverage[toml]==7.17.5
     # via
     #   -r requirements/test.in
     #   pytest-cov
@@ -36,9 +36,9 @@ mccabe==0.7.0
     # via pylint
 mypy-extensions==1.2.0
     # via isort
-packaging==26.3
+packaging==26.4
     # via pytest
-platformdirs==4.14.5
+platformdirs==4.14.8
     # via pylint
 pluggy==1.7.0
     # via
@@ -64,7 +64,7 @@ snowballstemmer==3.1.1
     # via pydocstyle
 testfixtures==12.4.0
     # via -r requirements/test.in
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via pylint
 typing-extensions==4.16.0
     # via testfixtures
